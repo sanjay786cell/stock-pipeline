@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: stock_prices
+
+  - name: processed
+    schema: processed
+    tables:
+      - name: stock_features
+
+  - name: ml
+    schema: ml
+    tables:
+      - name: predictions

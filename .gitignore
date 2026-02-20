@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+ml/model.pkl
+ml/scaler.pkl
+logs/
+.env
+dbt_project/stocks_dbt/target/
+dbt_project/stocks_dbt/dbt_packages/
